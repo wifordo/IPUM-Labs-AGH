@@ -1,1 +1,1 @@
-# IPUM-Labs-AGH
+# MLOps pierwsze kroki
